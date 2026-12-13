@@ -117,3 +117,7 @@ Built with a mobile-first approach, ShareSplit combines a modern user experience
 * Push Notifications
 * Advanced Analytics Dashboard
 * Multi-Currency Support
+
+## License
+
+MIT — see [LICENSE](LICENSE).
